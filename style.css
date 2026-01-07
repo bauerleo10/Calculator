@@ -1,0 +1,19 @@
+body {
+    display: flex;
+    background-color: grey;
+    height: 100vh;
+    align-items: center;
+}
+
+.container {
+    background-color: black;
+    height: 400px;
+    width: 400px;
+    margin:auto;
+}
+
+.display {
+    background-color: white;
+    color: black;
+    text-align: end;
+}
