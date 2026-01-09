@@ -1,5 +1,6 @@
 body {
     display: flex;
+    flex-direction: column;
     background-color: grey;
     height: 100vh;
     align-items: center;
@@ -7,13 +8,177 @@ body {
 
 .container {
     background-color: black;
+    display: flex;
+    flex-direction: column;
     height: 400px;
     width: 400px;
     margin:auto;
+    border-radius: 20px;
 }
 
 .display {
     background-color: white;
+    display:flex;
     color: black;
-    text-align: end;
+    justify-content: end;
+    align-items: center;
+    font-size: 24px;
+    margin: 20px;
+    margin-left: 50px;
+    border-radius: 50%;
+    height: 50px;
+    width: 300px;
 }
+
+.displayText {
+    margin: 50px;
+}
+
+.numbersAndOperators {
+    display: flex;
+    flex: 1;
+}
+
+
+.buttonContainer {
+    display:flex;
+    flex-direction: column;
+    font-size: 10px;
+    width: 300px;
+}
+
+.operatorContainer {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+}
+
+.operators {
+    display: flex;
+    flex-direction: column;
+}
+
+.buttons123 {
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    height: 75px;
+}
+.button1 {
+    height: 50px;
+    width: 50px;
+}
+
+.button2 {
+    height: 50px;
+    width: 50px;
+}
+
+.button3 {
+    height: 50px;
+    width: 50px;
+}
+
+.buttons456 {
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    height: 75px;
+}
+
+.button4 {
+    height: 50px;
+    width: 50px;
+}
+
+.button5 {
+    height: 50px;
+    width: 50px;
+}
+
+.button6 {
+    height: 50px;
+    width: 50px;
+}
+
+.buttons789 {
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    height: 75px;
+}
+
+.button7 {
+    height: 50px;
+    width: 50px;
+}
+
+.button8 {
+    height: 50px;
+    width: 50px;
+}
+
+.button9 {
+    height: 50px;
+    width: 50px;
+} 
+
+.containerbutton0 {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    height: 75px;
+}
+
+.button0 {
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    height: 50px;
+    width: 50px;
+}
+
+.buttonplus {
+    height: 35px;
+    width: 35px;
+    margin-top: 10px;
+}
+
+.buttonminus {
+    height: 35px;
+    width: 35px;
+    margin-top: 10px;
+}
+
+.buttonmult {
+    height: 35px;
+    width: 35px;
+    margin-top: 10px;
+}
+
+.buttondivide {
+    height: 35px;
+    width: 35px;
+    margin-top: 10px;
+}
+
+.buttonequal {
+    height: 35px;
+    width: 35px;
+    margin-top: 10px;
+}
+
+.buttonClear {
+    height: 35px;
+    width: 35px;
+    margin-top: 10px;
+    font-size: 10px;
+    text-align:center;
+}
+
+
+
+
+

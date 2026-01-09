@@ -1,37 +1,62 @@
-function add(a, b) {
-    let c = a + b
-    return c;
-}
+const display = document.querySelector(".displayText")
 
-function substract(a, b) {
-    let c = a - b
-    return c;
-}
+let valueStored = '';
 
-function multiply(a, b) {
-    let c = a * b
-    return c;
+function operate(){
+if (valueStored.includes("+")) {
+  let numbers = valueStored.split("+")
+  result = parseFloat(numbers[0]) + parseFloat(numbers[1])
 }
-
-function divide(a, b) {
-    let c = a / b
-    return c;
+else if (valueStored.includes("-")) {
+  let numbers = valueStored.split("-")
+  result = parseFloat(numbers[0]) - parseFloat(numbers[1])
 }
+else if (valueStored.includes("*")) {
+  let numbers = valueStored.split("*")
+  result = parseFloat(numbers[0]) * parseFloat(numbers[1])
+}
+else if (valueStored.includes("/")) {
+  let numbers = valueStored.split("/")
+  if (parseFloat(numbers[1]) === 0)
+  result = "Error, division by 0"
+  else {
+  result = parseFloat(numbers[0]) / parseFloat(numbers[1])
+}}
+valueStored = Number(result)
+display.textContent = valueStored}
 
-function operate(operator, a ,b){
-    if (operator === "+") {
-        return add(a,b)
-    }
-    if (operator === "-") {
-        return substract(a,b)
-    }
-    if (operator === "*") {
-        return multiply(a,b)
-    }
-    if (operator === "/") {
-        return divide(a,b)
-    }}
-    
-    
-    
-console.log(operate("/", 1, 3))
+document.querySelectorAll(".buttonContainer").forEach(button => {
+    button.addEventListener("click", (e) => {
+        valueStored += e.target.textContent;
+        display.textContent = valueStored;
+    });
+});
+
+document.querySelectorAll(".operators").forEach(button => {
+    button.addEventListener("click", (e) => {
+        valueStored = valueStored.toString();
+        if (valueStored.includes("+") || 
+            valueStored.includes("-") || 
+            valueStored.includes("*") || 
+            valueStored.includes("/"))
+            return operate() + (display.textContent = valueStored+= e.target.textContent);
+        else{
+        valueStored += e.target.textContent;
+        display.textContent = valueStored;
+    }});
+});
+
+
+
+
+const buttonequal = document.querySelector(".buttonequal")
+
+buttonequal.addEventListener("click", operate)
+  
+const buttonClear = document.querySelector(".buttonClear")
+
+buttonClear.addEventListener("click", (e) => {
+        valueStored="";
+        display.textContent = 0;
+    });
+
